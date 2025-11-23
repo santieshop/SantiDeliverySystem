@@ -1,0 +1,39 @@
+body {
+  background: #f6f8fb;
+}
+
+.gradient-card {
+  background: linear-gradient(135deg, #eef2ff, #dde7ff);
+}
+
+.gradient-card.warning {
+  background: linear-gradient(135deg, #fff3cd, #ffe9a6);
+}
+
+.gradient-card.info {
+  background: linear-gradient(135deg, #e0f7ff, #cdefff);
+}
+
+.gradient-card.success {
+  background: linear-gradient(135deg, #d1f7e5, #b7eecd);
+}
+
+.badge[class*="status-"] {
+  text-transform: capitalize;
+  letter-spacing: 0.2px;
+}
+
+.status-pending { background-color: #ffc107; }
+.status-assigned { background-color: #0dcaf0; }
+.status-picked_up { background-color: #0d6efd; }
+.status-delivered { background-color: #198754; }
+.status-cancelled { background-color: #6c757d; }
+
+.mobile-card {
+  border-left: 4px solid #0d6efd;
+}
+
+@media (max-width: 768px) {
+  .navbar-brand { font-size: 1.1rem; }
+  .mobile-card { border-left: 4px solid #198754; }
+}
